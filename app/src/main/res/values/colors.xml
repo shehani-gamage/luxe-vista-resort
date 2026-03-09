@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- colors.xml -->
+<resources>
+    <!-- Primary brand colors -->
+    <color name="primary">#FFC107</color>
+    <color name="primary_variant">#FF9800</color>
+    <color name="primary_dark">#E47400</color>
+    <color name="primary_light">#FFEB3B</color>
+
+    <!-- Secondary brand colors -->
+    <color name="secondary">#26A69A</color>
+    <color name="secondary_variant">#00766C</color>
+    <color name="secondary_light">#64D8CB</color>
+
+    <!-- Neutral colors -->
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#B00020</color>
+
+    <!-- Text colors -->
+    <color name="on_primary">#1D1D1D</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_background">#212121</color>
+    <color name="on_surface">#212121</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <!-- Text colors by emphasis -->
+    <color name="text_high_emphasis">#DE000000</color> <!-- 87% opacity -->
+    <color name="text_medium_emphasis">#99000000</color> <!-- 60% opacity -->
+    <color name="text_disabled">#61000000</color> <!-- 38% opacity -->
+
+    <!-- Hotel specific colors -->
+    <color name="hotel_accent">#FFC107</color>
+    <color name="hotel_success">#4CAF50</color>
+    <color name="hotel_info">#2196F3</color>
+    <color name="hotel_warning">#FF9800</color>
+    <color name="hotel_danger">#F44336</color>
+
+    <!-- Status bar color -->
+    <color name="status_bar">#004BA0</color>
+
+    <!-- Legacy support -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
